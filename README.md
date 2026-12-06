@@ -3,7 +3,7 @@
 **FinPulse**, modern web geliştirme prensipleri ve yapay zeka destekli geliştirme iş akışı kullanılarak hazırlanmış; gelir, gider, kategori bazlı bütçe limiti ve finansal analizlerinizi tarayıcınızda yerel olarak (`LocalStorage`) takip edebileceğiniz duyarlı (responsive) bir kişisel finans uygulamasıdır.
 
 > **Canlı Demo:** [https://finpulse-aca.netlify.app](https://finpulse-aca.netlify.app)  
-> **GitHub Deposu:** [https://github.com/ahmetcanarin/FinApp](https://github.com/ahmetcanarin/FinApp)
+> **GitHub Deposu:** [https://github.com/ahmetcanarin/FinPulse](https://github.com/ahmetcanarin/FinPulse)
 
 ---
 
@@ -76,8 +76,8 @@ Projeyi yerel bilgisayarınızda çalıştırmak için:
 
 ```bash
 # 1. Depoyu klonlayın
-git clone https://github.com/ahmetcanarin/FinApp.git
-cd FinApp
+git clone https://github.com/ahmetcanarin/FinPulse.git
+cd FinPulse
 
 # 2. Bağımlılıkları yükleyin
 npm install
