@@ -2,13 +2,12 @@
 
 **FinPulse**, modern web geliştirme prensipleri ve yapay zeka destekli geliştirme iş akışı kullanılarak hazırlanmış; gelir, gider, kategori bazlı bütçe limiti ve finansal analizlerinizi tarayıcınızda yerel olarak (`LocalStorage`) takip edebileceğiniz duyarlı (responsive) bir kişisel finans uygulamasıdır.
 
-> **Canlı Demo:** *(Netlify / Vercel yayını sonrası canlı linkinizi buraya ekleyin)*
+> **Canlı Demo:** [https://finpulse-aca.netlify.app](https://finpulse-aca.netlify.app)  
+> **GitHub Deposu:** [https://github.com/ahmetcanarin/FinApp](https://github.com/ahmetcanarin/FinApp)
 
 ---
 
 ## Ekran Görüntüsü
-
-> Projeyi tarayıcıda açtıktan sonra (`http://localhost:5173`) aldığınız ekran görüntüsünü `docs/screenshot.png` olarak kaydedin; aşağıdaki alan otomatik olarak görünecektir.
 
 ![FinPulse Ana Ekran](docs/screenshot.png)
 
@@ -36,7 +35,7 @@
 | Grafikler | **Recharts** |
 | İkonlar | **Lucide React** |
 | Veri Kalıcılığı | Tarayıcı **LocalStorage API** (`useLocalStorage` custom hook) |
-| Yayınlama | **Netlify** / **Vercel** uyumlu statik derleme (`dist/`) |
+| Yayınlama | **Netlify** ([finpulse-aca.netlify.app](https://finpulse-aca.netlify.app)) |
 
 ---
 
@@ -50,7 +49,7 @@ src/
 │   ├── ExpenseChart.tsx       # Kategori bazlı gider donut grafiği
 │   ├── Header.tsx             # Üst çubuk, dönem seçici, dışa aktarma & tema
 │   ├── SummaryCards.tsx       # Net bakiye, gelir, gider, tasarruf KPI kartları
-│   ├── ToastContainer.tsx     # İşlem geri bildirim bildirimleri
+│   ├── ToastContainer.tsx     # Anlık işlem bildirimleri (toast)
 │   ├── TransactionList.tsx    # Arama, filtreleme, sıralama ve işlem tablosu
 │   └── TransactionModal.tsx   # Gelir/gider ekleme & düzenleme formu
 ├── data/
@@ -77,8 +76,8 @@ Projeyi yerel bilgisayarınızda çalıştırmak için:
 
 ```bash
 # 1. Depoyu klonlayın
-git clone https://github.com/<kullanici-adiniz>/finpulse.git
-cd finpulse
+git clone https://github.com/ahmetcanarin/FinApp.git
+cd FinApp
 
 # 2. Bağımlılıkları yükleyin
 npm install
@@ -103,18 +102,12 @@ Bu proje **Web Geliştirme; Yapay Zeka Proje Yönergesi** adımları izlenerek y
 1. **Planlama & Mimari Tasarım:** Uygulama fikri, kullanıcı senaryoları, TypeScript veri modelleri (`Transaction`, `BudgetSettings`, `FilterState`) ve bileşen hiyerarşisi yapay zeka ile birlikte tasarlandı.
 2. **Bileşen & Stil Geliştirme:** Tailwind CSS v4 tasarım sistemi, erişilebilir native `<dialog>` modalları, `useLocalStorage` ve `useTheme` custom hook'ları ile Recharts grafik bileşeni iteratif olarak üretildi.
 3. **Kod Doğrulama & Hata Ayıklama:** TypeScript derleme hataları (`tsc -b`), CSS `color-scheme` uyumluluğu ve `<dialog>` scroll davranışları yapay zeka rehberliğinde kontrol edilip doğrulandı.
-4. **Dokümantasyon:** Kurulum adımları, klasör yapısı ve proje özeti bu `README.md` dosyasında yapılandırıldı.
+4. **Dokümantasyon & Yayınlama:** Kurulum adımları, klasör yapısı ve proje özeti bu `README.md` dosyasında yapılandırıldı; proje `netlify.toml` yapılandırmasıyla [finpulse-aca.netlify.app](https://finpulse-aca.netlify.app) adresinde canlıya alındı.
 
 ---
 
-## Canlıya Alma (Deploy)
+## Yayınlama (Deploy)
 
-### Netlify ile (Önerilen)
-1. Projeyi GitHub'da **public** bir depoya yükleyin.
-2. [Netlify](https://app.netlify.com/) üzerinde **Add new site → Import an existing project** adımlarını izleyin.
-3. Depoyu seçin; `netlify.toml` sayesinde `npm run build` ve `dist` klasörü otomatik algılanır.
-4. **Deploy site** butonuna tıklayıp canlı linki alın.
+Uygulama aktif olarak **Netlify** üzerinde yayındadır: [https://finpulse-aca.netlify.app](https://finpulse-aca.netlify.app)
 
-### Vercel ile
-1. [Vercel](https://vercel.com/) üzerinden GitHub deponuzu içe aktarın.
-2. Framework Preset olarak **Vite** otomatik seçilir; **Deploy** ile birkaç saniyede yayınlayın.
+Projeyi kendi hesabınızda yayınlamak isterseniz `netlify.toml` dosyası `npm run build` komutunu ve `dist` klasörünü otomatik tanır; depoyu [Netlify](https://app.netlify.com/) veya [Vercel](https://vercel.com/) üzerinden içe aktarmanız yeterlidir.
